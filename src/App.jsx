@@ -6,7 +6,8 @@ import Menus from "./pages/Menus";
 import Order from "./pages/Order";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Story from "./pages/Story";
-import ScrollToTop from "./components/ScrollToTop";function App() {
+import ScrollToTop from "./components/ScrollToTop";
+function App() {
   return (
     <>
       <Router>

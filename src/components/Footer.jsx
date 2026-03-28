@@ -3,10 +3,10 @@ import '../pages/Responsive design/TabFooter.css'
 function Footer() {
   return (
     <>
-      <footer class="footer">
-        <div class="footer-content">
+      <footer className="footer">
+        <div className="footer-content">
           <p>&copy; 2025 Oyerinde Daniel. All rights reserved.</p>
-          <div class="social-links">
+          <div className="social-links">
             <a href="https://github.com/dayniel1806" target="_blank">
               GitHub
             </a>

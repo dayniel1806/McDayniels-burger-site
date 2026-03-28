@@ -1,5 +1,4 @@
 import pic1 from "../assets/50_50-removebg-preview.jpg";
-import pic2 from "../assets/CheeseBurger.png";
 import pic3 from "../assets/Chicken-Burger.png";
 import pic4 from "../assets/In-N-Out-Double-Double.png";
 import pic5 from "../assets/Lamb-Burger.png";
@@ -21,7 +20,7 @@ const burgers = [
     price: "$12.99",
     content:
       "The quintessential type of burger, the Classic Cheeseburger, comprises juicy beef patties cooked to perfection, topped with a slice of melty American cheese, crisp lettuce, ripe tomato, thinly sliced onions, and dill pickle chips.",
-    image: pic2,
+    image: pic1,
   },
   {
     name: "Chicken Burger",
